@@ -1,0 +1,8 @@
+$AZ_RG="rg-breweries-demo"
+$AZ_LOCATION="westeurope"
+$APP_NAME="mk-breweries-demo-01"
+$APP_PLAN="breweries-plan"
+$COSMOS_ACCOUNT="breweries-cosmos"
+$COSMOS_DB="BreweriesDB"
+$COSMOS_CONTAINER="breweries"
+$GITHUB_REPO=""
